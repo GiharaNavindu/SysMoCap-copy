@@ -22,13 +22,13 @@ async function clean() {
 async function harness() {
     const msiCreator = new MSICreator({
         appDirectory: APP_DIR,
-        exe: "SysMocap.exe",
-        name: "SysMocap",
+        exe: "Rextro 2025.exe",
+        name: "Rextro 2025",
         arch: arch,
         manufacturer: "Xianfei Wang",
         icon: path.join(APP_DIR, "../../icons/sysmocap.ico"),
         outputDirectory: OUT_DIR,
-        description: "Sysmocap",
+        description: "Rextro 2025 - Your gateway to immersive VR experiences.",
         ui: {
             chooseDirectory: true,
             images: {

@@ -230,8 +230,8 @@ module.exports = {
                 show: "Show",
             },
             render: {
-                resp: "Camera view (drag the character and using AWSD)",
-                tips: "Tips: Drag the image to the background to change it, press R to start recording",
+                resp: "",
+                tips: "",
                 fullbody: "Full body",
                 face: "Close-up",
                 halfbody: "Half body",
